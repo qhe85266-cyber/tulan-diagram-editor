@@ -1,8 +1,15 @@
-# 图澜编辑器 · Tulan Diagrams
+# 图澜编辑器 · Mermaid 中文图表工具
 
 ![图澜原创品牌插图](assets/brand-cover.jpg)
 
-用文字梳理图表。基于 Mermaid Live Editor 的独立展示品牌与简体中文定制。
+在左侧输入 Mermaid 语法，右侧立即显示结果。启动后可以粘贴下面的例子，改一个节点，再把图导出成 SVG。
+
+```mermaid
+flowchart LR
+  A[整理需求] --> B{评审通过？}
+  B -->|是| C[进入开发]
+  B -->|否| A
+```
 
 ## 本项目主要解决什么问题
 
